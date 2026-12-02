@@ -74,12 +74,10 @@ function setMockupTheme(theme) {
   if (!screen) return;
 
   // Remove existing theme classes
-  screen.classList.remove("theme-velvet", "theme-ivory");
+  screen.classList.remove("theme-sufi", "theme-ishq", "theme-dusk", "theme-love");
 
-  if (theme === "velvet") {
-    screen.classList.add("theme-velvet");
-  } else if (theme === "ivory") {
-    screen.classList.add("theme-ivory");
+  if (theme === "sufi" || theme === "ishq" || theme === "dusk" || theme === "love") {
+    screen.classList.add(`theme-${theme}`);
   }
 
   // Update button active state
